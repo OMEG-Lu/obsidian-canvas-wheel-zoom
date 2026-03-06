@@ -1,0 +1,9 @@
+{
+  "id": "canvas-wheel-zoom",
+  "name": "Canvas Wheel Zoom",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.0",
+  "description": "Makes mouse wheel zoom in/out on Canvas instead of scrolling, while preserving trackpad pinch-to-zoom.",
+  "author": "yufenglu",
+  "isDesktopOnly": true
+}
