@@ -20,18 +20,9 @@ Mouse wheel vs. trackpad is distinguished using the `wheelDeltaY % 120 === 0` he
 
 ## Installation
 
-### From Obsidian Community Plugins (coming soon)
-
-1. Open Settings > Community plugins
-2. Search for "Canvas Wheel Zoom"
-3. Install and enable
-
-### Manual
-
-1. Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](https://github.com/OMEG-Lu/obsidian-canvas-wheel-zoom/releases/latest)
-2. Create a folder `canvas-wheel-zoom` in your vault's `.obsidian/plugins/` directory
-3. Place the downloaded files inside
-4. Enable the plugin in Settings > Community plugins
+1. Clone or download this repo
+2. Copy `main.js`, `manifest.json`, and `styles.css` into your vault's `.obsidian/plugins/canvas-wheel-zoom/` directory
+3. Enable the plugin in Settings > Community plugins
 
 ## Known limitations
 
